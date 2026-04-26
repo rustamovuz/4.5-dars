@@ -1,0 +1,14 @@
+[
+    {
+        "id": "5c3c93d1-d4fe-4cbb-9bd7-9a360acbde36",
+        "name": "apple",
+        "price": "100",
+        "count": "12"
+    },
+    {
+        "id": "8a5cea7d-e637-4c00-a577-b2ec030c7a36",
+        "name": "banana",
+        "price": "91",
+        "count": "42"
+    }
+]
